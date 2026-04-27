@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Crypt-URandom-0.54.tar.gz",
+      "gost12": "3c88aedd61339a79436bffb19674f65734ea9a4dd019ffa99c26ced2c46d19d9",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Crypt-URandom-0.54.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/D/DD/DDICK/Crypt-URandom-0.54.tar.gz",
+      "sha256": "4a73cd394933328da484aaeb8645d735b35465df60109e559e0a28b066053a57",
+      "size": 23803,
+      "token": "https://cpan.metacpan.org/authors/id/D/DD/DDICK/Crypt-URandom-0.54.tar.gz",
+      "wanted": "Crypt-URandom-0.54.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Crypt-URandom",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.54-1",
+    "name": "perl-Crypt-URandom",
+    "release": "1",
+    "version": "0.54"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Crypt-URandom.spec",
+    "gost12": "3eeac9801fb08491ea275d46ad5b5808ca2a9b2904723806c5f01d5b37a62d36",
+    "preprocessed_sha256": "65e463d40ac868f53c179e5e2a8589e80883486a65111359950d52c84360e712",
+    "sha256": "78cbc38053c7ed046c436fe1df1f7738dac7290c5e5b21084aa540310087b9fe"
+  }
+}

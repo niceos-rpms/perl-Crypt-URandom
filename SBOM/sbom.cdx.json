@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Crypt-URandom"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Crypt-URandom",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Crypt-URandom"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.54-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "78cbc38053c7ed046c436fe1df1f7738dac7290c5e5b21084aa540310087b9fe"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4803fdb53077bcdf63c10776c3493dc8c6fc0bbb6c54b34daad974c2c40d8f16"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Crypt-URandom@0.54-1",
+      "type": "library",
+      "version": "0.54-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4a73cd394933328da484aaeb8645d735b35465df60109e559e0a28b066053a57"
+        }
+      ],
+      "name": "Crypt-URandom-0.54.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DD/DDICK/Crypt-URandom-0.54.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Crypt-URandom-0.54.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Crypt-URandom"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Crypt-URandom",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Crypt-URandom"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.54-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "78cbc38053c7ed046c436fe1df1f7738dac7290c5e5b21084aa540310087b9fe"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4803fdb53077bcdf63c10776c3493dc8c6fc0bbb6c54b34daad974c2c40d8f16"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Crypt-URandom@0.54-1",
+      "type": "library",
+      "version": "0.54-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

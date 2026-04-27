@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-crypt-urandom:perl-crypt-urandom:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "perl",
+      "perl(Config)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Carp) >= 1.26",
+      "perl(FileHandle)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Crypt-URandom@0.54-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4803fdb53077bcdf63c10776c3493dc8c6fc0bbb6c54b34daad974c2c40d8f16",
+  "metadata_format": 2,
+  "package_dir": "perl-Crypt-URandom",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Crypt-URandom.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Crypt-URandom-0.54.tar.gz",
+        "gost12": "3c88aedd61339a79436bffb19674f65734ea9a4dd019ffa99c26ced2c46d19d9",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Crypt-URandom-0.54.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DD/DDICK/Crypt-URandom-0.54.tar.gz",
+        "sha256": "4a73cd394933328da484aaeb8645d735b35465df60109e559e0a28b066053a57",
+        "size": 23803,
+        "token": "https://cpan.metacpan.org/authors/id/D/DD/DDICK/Crypt-URandom-0.54.tar.gz",
+        "wanted": "Crypt-URandom-0.54.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.54-1",
+    "gost12": "3eeac9801fb08491ea275d46ad5b5808ca2a9b2904723806c5f01d5b37a62d36",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Crypt-URandom",
+    "preprocessed_sha256": "65e463d40ac868f53c179e5e2a8589e80883486a65111359950d52c84360e712",
+    "release": "1",
+    "sha256": "78cbc38053c7ed046c436fe1df1f7738dac7290c5e5b21084aa540310087b9fe",
+    "summary": "Non-blocking randomness for Perl",
+    "url": "https://metacpan.org/release/Crypt-URandom",
+    "version": "0.54"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
